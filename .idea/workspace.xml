@@ -5,28 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ea112e4a-353b-49f2-a155-589b412a0ff6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Codeveda_Internship.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Guessing_game/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Guessing_game/guessing_game.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python_weather_API/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python_weather_API/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python_weather_API/weather.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/To_do_list/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/To_do_list/to_do_list.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Word_counter/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Word_counter/sample.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Word_counter/word_counter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_scraper/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_scraper/data_scraper.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_scraper/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_scraper/scraped_data.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_basic_calculator/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_basic_calculator/calculator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/File_encryptor/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/File_encryptor/encryptor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/File_encryptor/key.key" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/File_encryptor/sample.text" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,6 +26,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;thamimkhonza-12&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/thamimkhonza-12/Codeveda_Internship.git&quot;,
+    &quot;accountId&quot;: &quot;103325ca-b24a-46bd-94f2-bbd45622a99d&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -59,13 +54,15 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.calculator.executor": "Run",
     "Python.data_scraper.executor": "Run",
+    "Python.encryptor.executor": "Run",
     "Python.guessing_game.executor": "Run",
     "Python.to_do_list.executor": "Run",
     "Python.weather.executor": "Run",
     "Python.word_counter.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "git-widget-placeholder": "master",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -89,7 +86,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1769868679760</updated>
-      <workItem from="1769868681322" duration="5075000" />
+      <workItem from="1769868681322" duration="6065000" />
+      <workItem from="1769968261745" duration="868000" />
     </task>
     <servers />
   </component>
